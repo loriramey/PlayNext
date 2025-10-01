@@ -1,0 +1,25 @@
+paths:
+  data_dir: "data"
+  artifacts_dir: "artifacts"
+  gamedata_csv: "data/gamedata.csv"
+  gamedata_parquet: "data/gamedata.parquet"
+
+search:
+  max_suggestions: 12
+  exact_match_boost: 100
+  startswith_boost: 25
+  min_score: 70
+
+recommend:
+  top_k: 10
+  similarity_source: "top50_parquet"   # or "matrix"
+  min_users_rated: 25
+
+affiliates:
+  amazon_tag: "yourtag-20"
+  enable_ebay: true
+
+bgg:
+  # pulled ~2–4x/yr
+  update_window_years: 1
+  request_pause_ms: 1100

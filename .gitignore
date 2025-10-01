@@ -1,0 +1,75 @@
+# =========================
+# Python Compiled Files
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyc
+*.pyd
+*.so
+
+# =========================
+# Virtual Environments
+# =========================
+venv/
+env/
+.venv/
+
+# =========================
+# Packaging / Build Artifacts
+# =========================
+build/
+dist/
+*.egg-info/
+.dist/
+
+# =========================
+# IDE and Editor Settings
+# =========================
+.idea/
+.vscode/
+
+# =========================
+# System Files (macOS / Windows)
+# =========================
+.DS_Store
+**/.DS_Store
+Thumbs.db
+
+# =========================
+# Data Artifacts
+# =========================
+# Project-generated artifacts
+# These are tracked via Git LFS — DO NOT ignore
+# Examples:
+# artifacts/cosine_similarity_matrix.npy
+# pipelines/state/sync_state.json
+
+# do ignore TEMP files or logs:
+artifacts/tmp/
+artifacts/cache/
+
+# =========================
+# Test Artifacts
+# =========================
+.coverage
+.pytest_cache/
+
+
+# =========================
+# Notes To Self re: Using Git LFS for Large Data Files
+# =========================
+
+# OPTIONAL: Uncomment if you *don’t* want to track raw/processed CSVs in Git at all.
+# But DO NOT ignore these if you're tracking them via Git LFS!
+# data/*.csv
+# data/**/*.csv
+
+# DO NOT IGNORE files tracked by Git LFS
+# Just make sure to use `git lfs track` for large files like these:
+
+# Examples of what to LFS track (don’t put these in .gitignore):
+# *.npy
+# *.parquet
+# *.pkl
+
